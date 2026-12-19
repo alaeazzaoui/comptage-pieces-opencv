@@ -1,0 +1,11 @@
+{
+  "flou": 9,
+  "bloc": 21,
+  "C": 2,
+  "fermeture": 5,
+  "internes": 1,
+  "separation": 0.6,
+  "aire_min": 0.003,
+  "aire_rel": 0.15,
+  "circ_min": 0.75
+}

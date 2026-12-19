@@ -1,0 +1,12 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+
+# Jeu de données Kaggle (116 Mo), voir README.md
+dataset/
+
+# Fichiers temporaires de Word et de Windows
+~$*
+Thumbs.db
+desktop.ini

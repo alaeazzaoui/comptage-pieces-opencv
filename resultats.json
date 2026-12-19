@@ -1,0 +1,61 @@
+{
+  "parametres": {
+    "flou": 9,
+    "bloc": 21,
+    "C": 2,
+    "fermeture": 5,
+    "internes": 1,
+    "separation": 0.6,
+    "aire_min": 0.003,
+    "aire_rel": 0.15,
+    "circ_min": 0.75
+  },
+  "train": {
+    "images": 968,
+    "exact_%": 68.8,
+    "a_1_pres_%": 79.1,
+    "erreur_moyenne": 1.29
+  },
+  "test": {
+    "images": 460,
+    "exact_%": 68.0,
+    "a_1_pres_%": 79.1,
+    "erreur_moyenne": 1.43
+  },
+  "test_reference_toujours_1": {
+    "images": 460,
+    "exact_%": 30.7,
+    "a_1_pres_%": 55.9,
+    "erreur_moyenne": 3.88
+  },
+  "test_1_pieces": {
+    "images": 141,
+    "exact_%": 91.5,
+    "a_1_pres_%": 96.5,
+    "erreur_moyenne": 0.25
+  },
+  "test_2_pieces": {
+    "images": 116,
+    "exact_%": 81.0,
+    "a_1_pres_%": 96.6,
+    "erreur_moyenne": 0.23
+  },
+  "test_3-5_pieces": {
+    "images": 69,
+    "exact_%": 47.8,
+    "a_1_pres_%": 66.7,
+    "erreur_moyenne": 1.16
+  },
+  "test_6-10_pieces": {
+    "images": 79,
+    "exact_%": 46.8,
+    "a_1_pres_%": 57.0,
+    "erreur_moyenne": 1.91
+  },
+  "test_11+_pieces": {
+    "images": 55,
+    "exact_%": 36.4,
+    "a_1_pres_%": 45.5,
+    "erreur_moyenne": 6.62
+  }
+}
