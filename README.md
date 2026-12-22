@@ -2,7 +2,7 @@
 
 Le programme localise les pièces de monnaie sur une photo et les compte, avec des méthodes classiques de vision par ordinateur (OpenCV). Il n'utilise aucun réseau de neurones et fonctionne sur un simple processeur.
 
-![Interface graphique : 6 pièces détectées](resultats/interface.png)
+![Interface graphique : 6 pièces détectées, la pièce 2 sélectionnée](resultats/interface.png)
 
 Projet du module Vision par ordinateur, EMSI, 2026 / 2027.
 Sujet 10 : *Object Detection and Counting with Classical Methods*.
@@ -43,7 +43,16 @@ python -m venv .venv
 .venv\Scripts\python interface.py
 ```
 
-Cliquer sur « Choisir une image ». L'interface affiche le nombre de pièces, les pièces détectées et les étapes du traitement.
+Cliquer sur « Ouvrir une image », sur l'un des trois exemples, ou sur « Caméra en direct » pour compter les pièces filmées par la webcam. L'interface affiche :
+
+- le nombre de pièces et le temps de calcul ;
+- la photo avec les pièces entourées et numérotées ;
+- les étapes du traitement en miniatures (cliquer dessus, ou touches 1 à 5, pour les agrandir) ;
+- un tableau avec le diamètre et la circularité de chaque pièce. Cliquer sur une pièce, dans l'image ou dans le tableau, l'entoure en orange.
+
+Les curseurs du panneau « Réglages » modifient les paramètres. Le comptage se met à jour aussitôt. « Revenir aux valeurs apprises » remet les valeurs de `parametres.json`. « Enregistrer le résultat » sauvegarde l'image annotée.
+
+Raccourcis : Ctrl+O ouvrir, Ctrl+S enregistrer, Échap arrêter la caméra.
 
 ### Ligne de commande
 
